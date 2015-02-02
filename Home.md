@@ -6,6 +6,7 @@ Please contact me (Noah) if you are particularly interested in any new features 
 
 The following features are planned to be implemented prior to the 1.0 release:
 
+1. Allow simultaneous visualization of different types of dataset (eg pacbio and illumina)
 1. VCF parsing
 1. Batch mode
     * analyze multiple/many SVs at once (from VCF), collecting statistics on support for each isoform
